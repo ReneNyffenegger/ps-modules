@@ -49,3 +49,6 @@
 [submodule "psHelpers"]
 	path = psHelpers
 	url = https://github.com/ReneNyffenegger/ps-module-psHelpers
+[submodule "FileNet-IDM"]
+	path = FileNet-IDM
+	url = .\\FileNet-IDM\\
